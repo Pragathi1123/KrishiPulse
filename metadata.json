@@ -1,6 +1,0 @@
-{
-  "name": "KrishiPulse",
-  "description": "AI-powered, multilingual smart agriculture platform empowering Indian farmers with crop planning, disease detection, market insights, and offline-first farm management.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
