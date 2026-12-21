@@ -1,0 +1,18 @@
+[33m7c08867[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Initial upload of new KrishiPulse application
+ .env.example                 |    9 [32m+[m
+ .gitignore                   |    8 [32m+[m
+ bun.lock                     | 1613 [32m++++++++++++++++++++++++++++++++++++++++++[m
+ dev-dist/registerSW.js       |    0
+ dev-dist/sw.js               |    0
+ dev-dist/workbox-afac4cd2.js |    0
+ eslint.config.mjs            |    8 [32m+[m
+ firebase-applet-config.json  |   12 [32m+[m
+ firebase-blueprint.json      |  144 [32m++++[m
+ firestore.rules              |  252 [32m+++++++[m
+ index.html                   |   36 [32m+[m
+ metadata.json                |    6 [32m+[m
+ package.json                 |   41 [32m++[m
+ public/apple-touch-icon.png  |  Bin [31m0[m -> [32m1593[m bytes
+ public/icon.svg              |    9 [32m+[m
+ public/pwa-192x192.png       |  Bin [31m0[m -> [32m1707[m bytes
+ 16 files changed, 2138 insertions(+)
