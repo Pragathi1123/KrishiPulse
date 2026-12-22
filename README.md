@@ -172,7 +172,7 @@ If you are interested in improving agricultural technology, feel free to fork th
 
 ## 👩‍💻 Developed By
 
-**Developer-Pragathi M**
+**Developer - Pragathi M**
 
 Developed with ❤️ to support farmers and make agriculture smarter, more informed, and more accessible.
 
