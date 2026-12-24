@@ -2,7 +2,7 @@
 # 🌱 KrishiPulse
 ### Your Farm. Your Language. Your AI Farming Companion.
 
-**KrishiPulse** is an AI-powered agricultural support platform designed to help farmers make smarter, data-driven farming decisions. It aims to connect crop planning, regional cultivation insights, market price analysis, AI-powered assistance, and agricultural guidance in one simple and accessible platform.
+**KrishiPulse** is an AI-powered agricultural support platform designed to help farmers make smarter, data-driven farming decisions. It aims to connect crop planning, regional cultivation insights, market price analysis, AI-powered assistance, and agricultural guidance in one simple and accessible platform. 
 
 Our mission is to help farmers understand market trends before planting, reduce the risk of oversupply, make informed crop choices, and improve their farming decisions.
 
