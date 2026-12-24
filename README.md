@@ -12,6 +12,7 @@ Our mission is to help farmers understand market trends before planting, reduce 
 
 Agriculture is one of the most important sectors of our economy, but farmers often face challenges such as:
 
+
 - Growing the same crops as many other farmers, resulting in oversupply.
 - Unexpected drops in market prices during harvest.
 - Limited access to reliable market information.
