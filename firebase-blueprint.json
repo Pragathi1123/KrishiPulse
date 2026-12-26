@@ -1,11 +1,11 @@
-{
+
+ {
   "entities": {
     "FarmerUser": {
       "title": "FarmerUser",
       "description": "Private farmer profile and preferences isolated strictly to the owning user.",
       "type": "object",
-      "properties": {
-        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+      "properties": {      "ownerId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
         "name": { "type": "string", "minLength": 1, "maxLength": 120 },
         "age": { "type": "number" },
         "mobile": { "type": "string", "maxLength": 20 },
